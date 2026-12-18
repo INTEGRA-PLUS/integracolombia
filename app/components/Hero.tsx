@@ -33,7 +33,7 @@ export default function Hero() {
               <span className="absolute inline-flex h-full w-full animate-pulseRing rounded-full bg-mint-400" />
               <span className="relative inline-flex h-2 w-2 rounded-full bg-mint-400" />
             </span>
-            SOFTWARE + IA + PAGOS PARA ISP
+            REDES + SOFTWARE + IA + PAGOS PARA ISP
           </span>
 
           <h1 className="mt-7 font-display text-[2.6rem] font-semibold leading-[1.02] tracking-tight text-white sm:text-6xl xl:text-[4rem]">
@@ -49,8 +49,9 @@ export default function Hero() {
           </p>
 
           <p className="mx-auto mt-5 max-w-xl animate-fade-up text-base leading-relaxed text-ink-200 sm:text-lg lg:mx-0" style={{ animationDelay: "320ms" }}>
-            Red MikroTik y OLT, facturación electrónica DIAN, cobro en línea con Integra Pay y atención por
-            WhatsApp con inteligencia artificial. Tu cliente paga y el servicio vuelve solo.
+            Somos expertos en redes: MikroTik, antenas, OLT, RADIUS y ACS. Y además facturación electrónica
+            DIAN, cobro en línea con Integra Pay y atención por WhatsApp con inteligencia artificial. Tu
+            cliente paga y el servicio vuelve solo.
           </p>
 
           <div className="mt-9 flex animate-fade-up flex-wrap items-center justify-center gap-3 lg:justify-start" style={{ animationDelay: "420ms" }}>

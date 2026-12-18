@@ -6,6 +6,7 @@ import Logo from "./Logo";
 import WhatsAppIcon from "./WhatsAppIcon";
 
 const links = [
+  { href: "#redes", label: "Redes" },
   { href: "#isp", label: "Plataforma ISP" },
   { href: "#crm", label: "CRM + IA" },
   { href: "#pagos", label: "Integra Pay" },
@@ -38,7 +39,7 @@ export default function Navbar() {
           <Logo size={36} />
         </a>
 
-        <ul className="hidden items-center gap-0.5 lg:flex">
+        <ul className="hidden items-center gap-0.5 xl:flex">
           {links.map((l) => (
             <li key={l.href}>
               <a
@@ -64,7 +65,7 @@ export default function Navbar() {
           <button
             type="button"
             onClick={() => setOpen((v) => !v)}
-            className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/10 text-white lg:hidden"
+            className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/10 text-white xl:hidden"
             aria-label={open ? "Cerrar menú" : "Abrir menú"}
             aria-expanded={open}
           >
@@ -76,7 +77,7 @@ export default function Navbar() {
       </nav>
 
       {open && (
-        <div className="mx-auto max-w-7xl px-5 pb-4 pt-2 lg:hidden">
+        <div className="mx-auto max-w-7xl px-5 pb-4 pt-2 xl:hidden">
           <ul className="grid gap-1 rounded-2xl border border-white/10 bg-ink-900/90 p-2">
             {links.map((l) => (
               <li key={l.href}>

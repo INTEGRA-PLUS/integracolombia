@@ -15,7 +15,7 @@ const spaceGrotesk = Space_Grotesk({
 });
 
 const descripcion =
-  "Software para ISP con red MikroTik y OLT, facturación electrónica DIAN, cobro en línea con Integra Pay y CRM con inteligencia artificial para WhatsApp. Corte y reconexión automáticos.";
+  "Software para ISP hecho por expertos en redes: MikroTik, antenas, OLT, RADIUS y ACS (TR-069), facturación electrónica DIAN, cobro en línea con Integra Pay y CRM con inteligencia artificial para WhatsApp. Corte y reconexión automáticos.";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://integracolombia.co"),
@@ -25,6 +25,10 @@ export const metadata: Metadata = {
     "software para ISP",
     "software para proveedores de internet",
     "MikroTik",
+    "RADIUS para ISP",
+    "ACS TR-069",
+    "monitoreo de antenas Ubiquiti",
+    "software para WISP",
     "facturación electrónica DIAN",
     "CRM WhatsApp",
     "inteligencia artificial",

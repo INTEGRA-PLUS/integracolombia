@@ -19,8 +19,11 @@ const eventos = [
   { icon: "invoice", titulo: "Factura electrónica aceptada", detalle: "DIAN · FV-10482 · $65.000" },
   { icon: "sparkles", titulo: "La IA resolvió un chat", detalle: "Leyó el comprobante y confirmó el pago" },
   { icon: "headset", titulo: "Radicado creado", detalle: "Diagnóstico: pérdida de señal en la ONU" },
+  { icon: "tower", titulo: "AP Sector Norte volvió", detalle: "Caída de 4 min · aviso por WhatsApp" },
   { icon: "send", titulo: "Ciclo de facturación listo", detalle: "1.248 facturas enviadas por WhatsApp" },
   { icon: "router", titulo: "Corte automático aplicado", detalle: "Factura vencida · cliente en morosos" },
+  { icon: "wifi", titulo: "Clave WiFi cambiada", detalle: "ACS · TR-069 · aplicada en la ONU" },
+  { icon: "key", titulo: "Sesión PPPoE autenticada", detalle: "RADIUS · IP fija y velocidad del plan" },
 ];
 
 export default function HeroOrbita() {

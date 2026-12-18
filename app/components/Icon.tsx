@@ -27,6 +27,11 @@ const paths: Record<string, React.ReactNode> = {
   bot: (<><rect x="4" y="8" width="16" height="12" rx="3" /><path d="M12 8V4M9 14h.01M15 14h.01M2 14h2M20 14h2" /></>),
   git: (<><circle cx="6" cy="6" r="2.5" /><circle cx="6" cy="18" r="2.5" /><circle cx="18" cy="8" r="2.5" /><path d="M6 8.5v7M18 10.5c0 4-6 3-11 6" /></>),
   terminal: (<path d="M4 17l6-5-6-5M12 19h8" />),
+  tower: (<><path d="M12 9v12M8 21l4-12 4 12M9.5 16.5h5" /><circle cx="12" cy="7" r="1.6" /><path d="M7.8 10.5a6 6 0 0 1 0-7M16.2 3.5a6 6 0 0 1 0 7M4.8 12.5a10 10 0 0 1 0-11M19.2 1.5a10 10 0 0 1 0 11" /></>),
+  key: (<><circle cx="8" cy="15" r="4.5" /><path d="m11.5 11.5 8.5-8.5M16 7l3 3M13.5 9.5l2 2" /></>),
+  wifi: (<><path d="M2.5 9a14 14 0 0 1 19 0M5.5 12.5a9.5 9.5 0 0 1 13 0M8.5 16a5 5 0 0 1 7 0" /><path d="M12 19.5h.01" /></>),
+  pulse: (<path d="M2 12h4l3-8 4 16 3-8h6" />),
+  route: (<><circle cx="6" cy="18" r="2.5" /><circle cx="18" cy="6" r="2.5" /><path d="M8.5 18H15a3.5 3.5 0 0 0 0-7H9a3.5 3.5 0 0 1 0-7h6.5" /></>),
   upload: (<><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z" /><path d="M14 3v6h6M12 18v-6M9 15l3-3 3 3" /></>),
 };
 

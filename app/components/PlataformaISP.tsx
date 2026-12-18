@@ -25,6 +25,35 @@ const modulos: Modulo[] = [
     ],
   },
   {
+    id: "inalambrica",
+    icon: "tower",
+    nombre: "Antenas y red inalámbrica",
+    resumen: "Tus torres, AP y antenas de cliente, vigilados y con su señal a la vista.",
+    puntos: [
+      "Descubrimiento automático de antenas y AP: Ubiquiti, MikroTik, Mimosa y Cambium.",
+      "Señal, ruido, CCQ y tasas de cada AP y de cada cliente (Ubiquiti airMAX y MikroTik wireless).",
+      "Histórico de señal por cliente y disponibilidad de cada equipo.",
+      "Panel NOC: qué está caído ahora, revisado cada minuto, con aviso por WhatsApp.",
+      "Log de caídas con hora y duración, exportable a Excel.",
+      "Reinicio de la antena del cliente y lectura de su puerto LAN desde el contrato.",
+      "Mapa inalámbrico y voltaje de los nodos solares con avisos.",
+    ],
+  },
+  {
+    id: "radius",
+    icon: "key",
+    nombre: "RADIUS y ACS",
+    resumen: "Autenticación PPPoE y administración de ONU, incluidas en la plataforma.",
+    puntos: [
+      "RADIUS de Integra: el PPPoE se autentica desde los contratos, sin secrets en el router.",
+      "El router recibe la IP fija, el perfil y la velocidad del plan de cada cliente.",
+      "Cambio a RADIUS con los clientes conectados; cada conexión queda registrada.",
+      "ACS (TR-069) ya conectado: cada ONU se une sola a su contrato por el serial.",
+      "Clave WiFi en 2,4 y 5 GHz e IPv6 en todas las ONU por lotes, desde Integra.",
+      "Túnel WireGuard para los ISP sin IP pública (CGNAT).",
+    ],
+  },
+  {
     id: "facturacion",
     icon: "invoice",
     nombre: "Facturación y DIAN",
@@ -88,6 +117,9 @@ const modulos: Modulo[] = [
       "Asignación masiva a técnicos, PQRS y solicitudes de servicio.",
       "App del técnico: materiales, radicados, firma, adjuntos y GPS.",
       "«Mi ruta» del técnico con navegación en un toque y mapa de técnicos en tiempo real.",
+      "Aviso por WhatsApp al técnico cuando le asignan o le cambian una orden.",
+      "Permiso de trabajo en alturas con firmas en el celular, aprobación y PDF.",
+      "Productividad de técnicos: labores cerradas por día, semana o mes.",
       "Inventario por bodega y entrega de material al técnico con firma.",
     ],
   },
@@ -156,7 +188,7 @@ export default function PlataformaISP() {
         <img src="/marca/integra.png" alt="Integra — Todo tu ISP, en un solo lugar" className="h-28 w-auto sm:h-36" loading="lazy" />
         </Reveal>
         <SectionHeader eyebrow="Software para ISP" title="Una plataforma para" highlight="toda tu operación">
-          Diez módulos que cubren desde el router hasta la contabilidad. Todo conectado: lo que pasa en uno se
+          Doce módulos que cubren desde el router hasta la contabilidad. Todo conectado: lo que pasa en uno se
           refleja en los demás.
         </SectionHeader>
 

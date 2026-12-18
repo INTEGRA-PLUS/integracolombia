@@ -7,6 +7,7 @@ const columnas = [
     titulo: "Productos",
     links: [
       { href: "#isp", label: "Software para ISP" },
+      { href: "#redes", label: "Redes: antenas, RADIUS y ACS" },
       { href: "#crm", label: "CRM + IA para WhatsApp" },
       { href: "#pagos", label: "Integra Pay" },
       { href: "#web", label: "Páginas web para ISP" },

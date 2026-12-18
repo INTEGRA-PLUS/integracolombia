@@ -11,6 +11,7 @@ import Migracion from "./components/Migracion";
 import Navbar from "./components/Navbar";
 import PaginasWeb from "./components/PaginasWeb";
 import PlataformaISP from "./components/PlataformaISP";
+import Redes from "./components/Redes";
 import WhatsAppFlotante from "./components/WhatsAppFlotante";
 
 export default function Home() {
@@ -19,6 +20,7 @@ export default function Home() {
       <Navbar />
       <Hero />
       <Clientes />
+      <Redes />
       <Ecosistema />
       <PlataformaISP />
       <Crm />

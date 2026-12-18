@@ -3,7 +3,8 @@ import { SectionHeader } from "./Ui";
 
 // Integraciones que existen hoy en el código de la plataforma.
 const items = [
-  "MikroTik RouterOS", "SmartOLT", "AdminOLT", "GenieACS · TR-069", "DIAN · Facturación electrónica",
+  "MikroTik RouterOS", "Ubiquiti airMAX", "RADIUS · PPPoE", "GenieACS · TR-069", "SmartOLT", "AdminOLT",
+  "OLT Huawei · ZTE · V-SOL · C-Data", "SNMP", "WireGuard", "DIAN · Facturación electrónica",
   "Nómina electrónica DIAN", "WhatsApp Cloud API (Meta)", "Instagram y Messenger", "Integra Pay", "Wompi",
   "PayU", "ePayco", "Efecty", "Siigo", "Brevo", "SMS masivos", "Google Maps", "Waze", "Firebase",
   "HetrixTools", "PlayHub", "API REST + MCP",
