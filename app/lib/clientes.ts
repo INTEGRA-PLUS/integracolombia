@@ -1,9 +1,52 @@
 // Logos de ISP que usan Integra (tomados del logo que cada uno cargó en la plataforma).
+// Megastore va de primero a propósito; el resto en orden alfabético.
 export const clientes = [
+  {
+    "id": "megastoresas",
+    "nombre": "Megastore",
+    "w": 159,
+    "h": 160
+  },
+  {
+    "id": "adctelecom",
+    "nombre": "ADC Telecomunicaciones",
+    "w": 162,
+    "h": 160
+  },
+  {
+    "id": "afatel",
+    "nombre": "Afatel",
+    "w": 236,
+    "h": 75
+  },
+  {
+    "id": "almeidascomunicaciones",
+    "nombre": "Almeidas Comunicaciones",
+    "w": 133,
+    "h": 160
+  },
+  {
+    "id": "atlanticlink",
+    "nombre": "Atlantic Link",
+    "w": 186,
+    "h": 160
+  },
   {
     "id": "azsolucionesgerenciales",
     "nombre": "AZ Soluciones Gerenciales",
     "w": 310,
+    "h": 160
+  },
+  {
+    "id": "belcomit",
+    "nombre": "Belcom IT",
+    "w": 168,
+    "h": 160
+  },
+  {
+    "id": "cablenet",
+    "nombre": "CableNet JM",
+    "w": 160,
     "h": 160
   },
   {
@@ -31,6 +74,30 @@ export const clientes = [
     "h": 160
   },
   {
+    "id": "conexioncolombianet",
+    "nombre": "Conexión Colombia Net",
+    "w": 169,
+    "h": 160
+  },
+  {
+    "id": "conexionesdigitales",
+    "nombre": "Conexiones TV Net",
+    "w": 360,
+    "h": 135
+  },
+  {
+    "id": "costelcom",
+    "nombre": "Costelcom",
+    "w": 333,
+    "h": 160
+  },
+  {
+    "id": "csiserviciosysoluciones",
+    "nombre": "C.S.I.",
+    "w": 160,
+    "h": 160
+  },
+  {
     "id": "cybertnet",
     "nombre": "Cybertnet G&L",
     "w": 360,
@@ -43,9 +110,27 @@ export const clientes = [
     "h": 131
   },
   {
+    "id": "egacomunicaciones",
+    "nombre": "EGA Comunicaciones",
+    "w": 201,
+    "h": 160
+  },
+  {
+    "id": "enternetcomunicaciones",
+    "nombre": "Enter-Net Comunicaciones",
+    "w": 174,
+    "h": 160
+  },
+  {
     "id": "fibercloud",
     "nombre": "Fiber Cloud",
     "w": 342,
+    "h": 160
+  },
+  {
+    "id": "fullinternet",
+    "nombre": "Full Internet",
+    "w": 173,
     "h": 160
   },
   {
@@ -109,21 +194,51 @@ export const clientes = [
     "h": 160
   },
   {
+    "id": "jhedacomunicaciones",
+    "nombre": "Jheda Comunicaciones",
+    "w": 186,
+    "h": 160
+  },
+  {
+    "id": "linktelecom",
+    "nombre": "Link Telecom",
+    "w": 121,
+    "h": 160
+  },
+  {
     "id": "magdanet",
     "nombre": "Magdanet",
     "w": 360,
     "h": 115
   },
   {
-    "id": "megastoresas",
-    "nombre": "Megastore",
-    "w": 159,
+    "id": "makrosistem",
+    "nombre": "Makrosistem",
+    "w": 178,
+    "h": 151
+  },
+  {
+    "id": "megadysk",
+    "nombre": "Megadisk",
+    "w": 203,
+    "h": 160
+  },
+  {
+    "id": "mundopcsas",
+    "nombre": "Mundo PC",
+    "w": 167,
     "h": 160
   },
   {
     "id": "nactechnolog",
     "nombre": "NAC Technology",
     "w": 318,
+    "h": 160
+  },
+  {
+    "id": "networkhome",
+    "nombre": "Network Home + TV Tumaco",
+    "w": 180,
     "h": 160
   },
   {
@@ -187,6 +302,12 @@ export const clientes = [
     "h": 160
   },
   {
+    "id": "rionet",
+    "nombre": "Rionet",
+    "w": 360,
+    "h": 155
+  },
+  {
     "id": "rivertel",
     "nombre": "Rivertel",
     "w": 218,
@@ -199,10 +320,28 @@ export const clientes = [
     "h": 157
   },
   {
+    "id": "solunet",
+    "nombre": "Solunet ISP",
+    "w": 360,
+    "h": 109
+  },
+  {
     "id": "starnetsas",
     "nombre": "Starnet",
     "w": 160,
     "h": 160
+  },
+  {
+    "id": "startwil",
+    "nombre": "Startwil",
+    "w": 360,
+    "h": 87
+  },
+  {
+    "id": "tarrix",
+    "nombre": "Tarrix Telecom",
+    "w": 360,
+    "h": 115
   },
   {
     "id": "telepon",
@@ -223,9 +362,21 @@ export const clientes = [
     "h": 160
   },
   {
+    "id": "unimospartners",
+    "nombre": "Unimos Partners",
+    "w": 188,
+    "h": 72
+  },
+  {
     "id": "velozweb",
     "nombre": "Veloz Web TV",
     "w": 161,
+    "h": 160
+  },
+  {
+    "id": "wowtelecomunicaciones",
+    "nombre": "Woow TV",
+    "w": 166,
     "h": 160
   },
   {
