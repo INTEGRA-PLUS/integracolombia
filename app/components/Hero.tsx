@@ -37,7 +37,7 @@ export default function Hero() {
           </span>
 
           <h1 className="mt-7 font-display text-[2.6rem] font-semibold leading-[1.02] tracking-tight text-white sm:text-6xl xl:text-[4rem]">
-            <span className="block animate-fade-up">Todo tu ISP en</span>
+            <span className="block animate-fade-up">Software para ISP,</span>{" "}
             <span className="relative mt-1 block animate-fade-up" style={{ animationDelay: "120ms" }}>
               <span className="shimmer-text lg:whitespace-nowrap">un solo ecosistema</span>
             </span>
@@ -49,8 +49,8 @@ export default function Hero() {
           </p>
 
           <p className="mx-auto mt-5 max-w-xl animate-fade-up text-base leading-relaxed text-ink-200 sm:text-lg lg:mx-0" style={{ animationDelay: "320ms" }}>
-            Somos expertos en redes: MikroTik, antenas, OLT, RADIUS y ACS. Y además facturación electrónica
-            DIAN, cobro en línea con Integra Pay y atención por WhatsApp con inteligencia artificial. Tu
+            Software para proveedores de internet en Colombia, hecho por expertos en redes: MikroTik, antenas,
+            OLT, RADIUS y ACS. Y además facturación electrónica DIAN, cobro en línea con Integra Pay y atención por WhatsApp con inteligencia artificial. Tu
             cliente paga y el servicio vuelve solo.
           </p>
 

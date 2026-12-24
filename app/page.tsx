@@ -13,6 +13,13 @@ import PaginasWeb from "./components/PaginasWeb";
 import PlataformaISP from "./components/PlataformaISP";
 import Redes from "./components/Redes";
 import WhatsAppFlotante from "./components/WhatsAppFlotante";
+import { DESCRIPCION, metadatos } from "./lib/seo";
+
+export const metadata = metadatos({
+  ruta: "/",
+  titulo: "Software para ISP en Colombia con MikroTik y DIAN | Integra",
+  descripcion: DESCRIPCION,
+});
 
 export default function Home() {
   return (

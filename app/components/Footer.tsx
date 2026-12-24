@@ -1,24 +1,25 @@
-import { WHATSAPP_VISIBLE, wa } from "../lib/contacto";
+import { INTEGRAPAY_URL, WHATSAPP_VISIBLE, wa } from "../lib/contacto";
 import Logo from "./Logo";
 import WhatsAppIcon from "./WhatsAppIcon";
 
-const columnas = [
+const columnas: { titulo: string; links: { href: string; label: string; externo?: boolean }[] }[] = [
   {
     titulo: "Productos",
     links: [
-      { href: "#isp", label: "Software para ISP" },
-      { href: "#redes", label: "Redes: antenas, RADIUS y ACS" },
-      { href: "#crm", label: "CRM + IA para WhatsApp" },
-      { href: "#pagos", label: "Integra Pay" },
-      { href: "#web", label: "Páginas web para ISP" },
+      { href: "/software-para-isp", label: "Software para ISP" },
+      { href: "/#redes", label: "Redes: antenas, RADIUS y ACS" },
+      { href: "/crm-whatsapp", label: "CRM + IA para WhatsApp" },
+      { href: "/integra-pay", label: "Integra Pay" },
+      { href: INTEGRAPAY_URL, label: "Sitio oficial de IntegraPay ↗", externo: true },
+      { href: "/paginas-web", label: "Páginas web para ISP" },
     ],
   },
   {
     titulo: "Empresa",
     links: [
-      { href: "#ecosistema", label: "Cómo funciona" },
-      { href: "#migracion", label: "Migración asistida" },
-      { href: "#faq", label: "Preguntas frecuentes" },
+      { href: "/#ecosistema", label: "Cómo funciona" },
+      { href: "/#migracion", label: "Migración asistida" },
+      { href: "/#faq", label: "Preguntas frecuentes" },
       { href: "/trabaja-con-nosotros", label: "Trabaja con nosotros" },
     ],
   },
@@ -67,7 +68,7 @@ export default function Footer() {
               <ul className="mt-5 space-y-3">
                 {c.links.map((l) => (
                   <li key={l.href}>
-                    <a href={l.href} className="text-sm text-ink-200 transition-colors hover:text-white">{l.label}</a>
+                    <a href={l.href} {...(l.externo && { target: "_blank", rel: "noopener" })} className="text-sm text-ink-200 transition-colors hover:text-white">{l.label}</a>
                   </li>
                 ))}
               </ul>

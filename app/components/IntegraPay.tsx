@@ -1,6 +1,7 @@
+import { INTEGRAPAY_URL } from "../lib/contacto";
 import Icon from "./Icon";
 import Reveal from "./Reveal";
-import { SectionHeader, WaButton } from "./Ui";
+import { EnlacePagina, SectionHeader, WaButton } from "./Ui";
 
 const beneficios = [
   { icon: "send", titulo: "Cada factura, publicada sola", texto: "Apenas se genera la factura del mes, sube a la pasarela con el valor, el vencimiento y los datos del cliente. Si algo falla, se reintenta cada 15 minutos." },
@@ -26,44 +27,17 @@ export default function IntegraPay() {
               La pasarela de pagos de Integra está conectada a tu facturación. Tus clientes pagan desde el
               celular y tú no tienes que conciliar nada a mano.
             </SectionHeader>
-            <Reveal className="mt-8 flex flex-wrap gap-3">
+            <Reveal className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-3">
               <WaButton mensaje="Hola, quiero activar Integra Pay para cobrar en línea a mis clientes.">
                 Activar Integra Pay
               </WaButton>
+              <EnlacePagina href="/integra-pay">Cómo funciona Integra Pay</EnlacePagina>
+              <EnlacePagina href={INTEGRAPAY_URL} externo>Sitio oficial de IntegraPay</EnlacePagina>
             </Reveal>
           </div>
 
           {/* Tarjeta ilustrativa del recorrido de un pago */}
-          <Reveal className="relative">
-            <div aria-hidden className="absolute -inset-8 rounded-full bg-mint-500/10 blur-3xl" />
-            <div className="relative rounded-3xl border border-mint-300/20 bg-ink-900/80 p-6 shadow-elevated sm:p-8">
-              <div className="flex items-center justify-between">
-                <span className="text-xs font-semibold uppercase tracking-[0.18em] text-mint-300">Factura FV-10482</span>
-                <span className="rounded-full bg-mint-500/15 px-3 py-1 text-xs font-semibold text-mint-300">Pagada</span>
-              </div>
-              <div className="mt-4 font-display text-4xl font-semibold text-white">$65.000</div>
-              <div className="text-sm text-ink-300">Plan fibra 300 Mbps · octubre</div>
-              <ol className="mt-7 space-y-4">
-                {[
-                  ["Factura generada", "Ciclo del grupo de corte 5"],
-                  ["Publicada en Integra Pay", "Cobro enviado al WhatsApp del cliente"],
-                  ["Pago aprobado", "Recibo de caja creado automáticamente"],
-                  ["Servicio reconectado", "Salió de morosos en el MikroTik"],
-                ].map(([t, d], i) => (
-                  <li key={t} className="flex gap-4">
-                    <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-mint-500 text-ink-950">
-                      <Icon name={i === 3 ? "bolt" : "check"} className="h-4 w-4" />
-                    </span>
-                    <div>
-                      <div className="text-sm font-semibold text-white">{t}</div>
-                      <div className="text-xs text-ink-300">{d}</div>
-                    </div>
-                  </li>
-                ))}
-              </ol>
-              <p className="mt-6 text-center text-[11px] text-ink-400">Ejemplo ilustrativo</p>
-            </div>
-          </Reveal>
+          <RecorridoPago />
         </div>
 
         <div className="mt-16 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
@@ -79,5 +53,41 @@ export default function IntegraPay() {
         </div>
       </div>
     </section>
+  );
+}
+
+/** Recorrido de un pago. Lo usan el inicio y /integra-pay. */
+export function RecorridoPago() {
+  return (
+    <Reveal className="relative">
+      <div aria-hidden className="absolute -inset-8 rounded-full bg-mint-500/10 blur-3xl" />
+      <div className="relative rounded-3xl border border-mint-300/20 bg-ink-900/80 p-6 shadow-elevated sm:p-8">
+        <div className="flex items-center justify-between">
+          <span className="text-xs font-semibold uppercase tracking-[0.18em] text-mint-300">Factura FV-10482</span>
+          <span className="rounded-full bg-mint-500/15 px-3 py-1 text-xs font-semibold text-mint-300">Pagada</span>
+        </div>
+        <div className="mt-4 font-display text-4xl font-semibold text-white">$65.000</div>
+        <div className="text-sm text-ink-300">Plan fibra 300 Mbps · octubre</div>
+        <ol className="mt-7 space-y-4">
+          {[
+            ["Factura generada", "Ciclo del grupo de corte 5"],
+            ["Publicada en Integra Pay", "Cobro enviado al WhatsApp del cliente"],
+            ["Pago aprobado", "Recibo de caja creado automáticamente"],
+            ["Servicio reconectado", "Salió de morosos en el MikroTik"],
+          ].map(([t, d], i) => (
+            <li key={t} className="flex gap-4">
+              <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-mint-500 text-ink-950">
+                <Icon name={i === 3 ? "bolt" : "check"} className="h-4 w-4" />
+              </span>
+              <div>
+                <div className="text-sm font-semibold text-white">{t}</div>
+                <div className="text-xs text-ink-300">{d}</div>
+              </div>
+            </li>
+          ))}
+        </ol>
+        <p className="mt-6 text-center text-[11px] text-ink-400">Ejemplo ilustrativo</p>
+      </div>
+    </Reveal>
   );
 }

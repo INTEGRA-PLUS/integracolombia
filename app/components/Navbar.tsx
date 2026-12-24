@@ -6,13 +6,13 @@ import Logo from "./Logo";
 import WhatsAppIcon from "./WhatsAppIcon";
 
 const links = [
-  { href: "#redes", label: "Redes" },
-  { href: "#isp", label: "Plataforma ISP" },
-  { href: "#crm", label: "CRM + IA" },
-  { href: "#pagos", label: "Integra Pay" },
-  { href: "#web", label: "Páginas web" },
-  { href: "#migracion", label: "Migración" },
-  { href: "#faq", label: "Preguntas" },
+  { href: "/#redes", label: "Redes" },
+  { href: "/#isp", label: "Plataforma ISP" },
+  { href: "/#crm", label: "CRM + IA" },
+  { href: "/#pagos", label: "Integra Pay" },
+  { href: "/#web", label: "Páginas web" },
+  { href: "/#migracion", label: "Migración" },
+  { href: "/#faq", label: "Preguntas" },
 ];
 
 export default function Navbar() {
@@ -35,7 +35,7 @@ export default function Navbar() {
       }`}
     >
       <nav className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-5 sm:px-6">
-        <a href="#inicio" className="flex shrink-0 items-center" aria-label="Integra — inicio">
+        <a href="/#inicio" className="flex shrink-0 items-center" aria-label="Integra — inicio">
           <Logo size={36} />
         </a>
 

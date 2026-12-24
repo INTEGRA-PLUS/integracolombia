@@ -55,3 +55,12 @@ export function WaButton({
     </a>
   );
 }
+
+/** Enlace de texto a la página de un producto o, con `externo`, a otro sitio en una pestaña nueva. */
+export function EnlacePagina({ href, children, externo = false }: { href: string; children: ReactNode; externo?: boolean }) {
+  return (
+    <a href={href} {...(externo && { target: "_blank", rel: "noopener" })} className="inline-flex items-center gap-2 text-sm font-semibold text-mint-300 underline-offset-4 transition-colors hover:text-white hover:underline">
+      {children} <span aria-hidden>{externo ? "↗" : "→"}</span>
+    </a>
+  );
+}
