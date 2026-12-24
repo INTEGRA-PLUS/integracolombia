@@ -68,6 +68,16 @@ export default function RootLayout({
 }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="es" className={`${inter.variable} ${spaceGrotesk.variable}`}>
+      <head>
+        {/* Google Tag Manager (GTM-P2B9HJ7B): código entregado por el dueño, tal cual. */}
+        <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-P2B9HJ7B" />
+        <script
+          dangerouslySetInnerHTML={{
+            __html:
+              "window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments);}gtag('js', new Date());",
+          }}
+        />
+      </head>
       <body className="bg-ink-950 text-ink-50 font-sans antialiased">
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(organizacion) }} />
         {children}
