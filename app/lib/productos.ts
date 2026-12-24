@@ -147,7 +147,7 @@ export const productos: Producto[] = [
       },
     ],
     preguntas: [
-      ["¿Cuánto cuesta Integra Pay?", "Se cobra una comisión por transacción que se acuerda con cada empresa, según su volumen de pagos. Escríbenos por WhatsApp y armamos tu propuesta."],
+      ["¿Cuánto cuesta Integra Pay?", "Escríbenos por WhatsApp y te armamos una propuesta para tu empresa."],
       ["¿Puedo seguir recibiendo pagos en caja?", "Sí. El pago en caja también reconecta al cliente y retira el cobro de la pasarela."],
     ],
   },
