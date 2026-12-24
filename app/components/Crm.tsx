@@ -1,6 +1,6 @@
 import Icon from "./Icon";
 import Reveal from "./Reveal";
-import { SectionHeader, WaButton } from "./Ui";
+import { EnlacePagina, SectionHeader, WaButton } from "./Ui";
 
 const ia = [
   { icon: "sparkles", titulo: "Atiende y resuelve con tus datos", texto: "Entiende lo que escribe el cliente y consulta Integra: su factura, su estado, su plan, su consumo, su WiFi. Si hay una falla, crea el radicado." },
@@ -37,34 +37,7 @@ export default function Crm() {
 
         <div className="mt-16 grid items-center gap-10 lg:grid-cols-2">
           {/* Conversación de ejemplo */}
-          <Reveal className="relative mx-auto w-full max-w-md">
-            <div aria-hidden className="absolute -inset-6 rounded-[2.5rem] bg-mint-500/10 blur-2xl" />
-            <div className="relative overflow-hidden rounded-[2rem] border border-white/10 bg-[#0b141a] shadow-elevated">
-              <div className="flex items-center gap-3 bg-[#1f2c34] px-5 py-4">
-                <span className="flex h-10 w-10 items-center justify-center rounded-full bg-mint-500 text-ink-950">
-                  <Icon name="router" className="h-5 w-5" />
-                </span>
-                <div>
-                  <div className="text-sm font-semibold text-white">Tu ISP</div>
-                  <div className="text-[11px] text-mint-300">en línea · asistente con IA</div>
-                </div>
-              </div>
-              <div className="space-y-3 px-4 py-5 text-[13px] leading-snug">
-                <Burbuja lado="cliente">Hola, ¿cuánto debo? ya pagué por transferencia</Burbuja>
-                <Burbuja lado="cliente" adjunto>📎 comprobante.jpg</Burbuja>
-                <Burbuja lado="bot">
-                  Hola María 👋 Veo tu comprobante por <b>$65.000</b> del 3 de octubre. Tu factura de octubre era
-                  de $65.000, así que <b>quedas al día</b>. Ya se lo pasé a caja para registrarlo.
-                </Burbuja>
-                <Burbuja lado="cliente">y el internet me está fallando desde ayer</Burbuja>
-                <Burbuja lado="bot">
-                  Revisé tu conexión: tu equipo está en línea pero con pérdida de señal. Abrí el radicado{" "}
-                  <b>#4821</b> y un técnico te contacta hoy. ¿Te sirve en la tarde?
-                </Burbuja>
-              </div>
-            </div>
-            <p className="relative mt-3 text-center text-xs text-ink-300">Conversación de ejemplo</p>
-          </Reveal>
+          <ChatEjemplo />
 
           <div>
             <Reveal>
@@ -103,6 +76,9 @@ export default function Crm() {
                 Ver el CRM en acción
               </WaButton>
               <p className="text-center text-xs text-ink-300">Conexión oficial con la API de WhatsApp de Meta</p>
+              <div className="text-center">
+                <EnlacePagina href="/crm-whatsapp">Conocer el CRM para WhatsApp</EnlacePagina>
+              </div>
             </div>
           </div>
         </Reveal>
@@ -124,5 +100,39 @@ function Burbuja({ lado, children, adjunto }: { lado: "cliente" | "bot"; childre
         {children}
       </div>
     </div>
+  );
+}
+
+/** Conversación de ejemplo. La usan el inicio y /crm-whatsapp. */
+export function ChatEjemplo() {
+  return (
+    <Reveal className="relative mx-auto w-full max-w-md">
+      <div aria-hidden className="absolute -inset-6 rounded-[2.5rem] bg-mint-500/10 blur-2xl" />
+      <div className="relative overflow-hidden rounded-[2rem] border border-white/10 bg-[#0b141a] shadow-elevated">
+        <div className="flex items-center gap-3 bg-[#1f2c34] px-5 py-4">
+          <span className="flex h-10 w-10 items-center justify-center rounded-full bg-mint-500 text-ink-950">
+            <Icon name="router" className="h-5 w-5" />
+          </span>
+          <div>
+            <div className="text-sm font-semibold text-white">Tu ISP</div>
+            <div className="text-[11px] text-mint-300">en línea · asistente con IA</div>
+          </div>
+        </div>
+        <div className="space-y-3 px-4 py-5 text-[13px] leading-snug">
+          <Burbuja lado="cliente">Hola, ¿cuánto debo? ya pagué por transferencia</Burbuja>
+          <Burbuja lado="cliente" adjunto>📎 comprobante.jpg</Burbuja>
+          <Burbuja lado="bot">
+            Hola María 👋 Veo tu comprobante por <b>$65.000</b> del 3 de octubre. Tu factura de octubre era
+            de $65.000, así que <b>quedas al día</b>. Ya se lo pasé a caja para registrarlo.
+          </Burbuja>
+          <Burbuja lado="cliente">y el internet me está fallando desde ayer</Burbuja>
+          <Burbuja lado="bot">
+            Revisé tu conexión: tu equipo está en línea pero con pérdida de señal. Abrí el radicado{" "}
+            <b>#4821</b> y un técnico te contacta hoy. ¿Te sirve en la tarde?
+          </Burbuja>
+        </div>
+      </div>
+      <p className="relative mt-3 text-center text-xs text-ink-300">Conversación de ejemplo</p>
+    </Reveal>
   );
 }

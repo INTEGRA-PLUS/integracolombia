@@ -1,6 +1,6 @@
 import Icon from "./Icon";
 import Reveal from "./Reveal";
-import { SectionHeader, WaButton } from "./Ui";
+import { EnlacePagina, SectionHeader, WaButton } from "./Ui";
 
 const incluye = [
   { icon: "globe", titulo: "Diseño profesional a tu marca", texto: "Tu logo, tus colores y tus planes, pensada para verse bien en el celular." },
@@ -30,8 +30,9 @@ export default function PaginasWeb() {
             </Reveal>
           ))}
         </div>
-        <Reveal className="mt-12 flex justify-center">
+        <Reveal className="mt-12 flex flex-wrap items-center justify-center gap-x-6 gap-y-3">
           <WaButton mensaje="Hola, quiero una página web para mi ISP.">Quiero la página de mi ISP</WaButton>
+          <EnlacePagina href="/paginas-web">Qué incluye la página web</EnlacePagina>
         </Reveal>
       </div>
     </section>

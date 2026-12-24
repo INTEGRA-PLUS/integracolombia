@@ -55,3 +55,12 @@ export function WaButton({
     </a>
   );
 }
+
+/** Enlace de una sección del inicio a la página propia del producto. */
+export function EnlacePagina({ href, children }: { href: string; children: ReactNode }) {
+  return (
+    <a href={href} className="inline-flex items-center gap-2 text-sm font-semibold text-mint-300 underline-offset-4 transition-colors hover:text-white hover:underline">
+      {children} <span aria-hidden>→</span>
+    </a>
+  );
+}

@@ -1,23 +1,15 @@
-import type { Metadata } from "next";
 import Footer from "../components/Footer";
 import Icon from "../components/Icon";
 import Logo from "../components/Logo";
 import Postulacion from "../components/Postulacion";
+import { metadatos } from "../lib/seo";
 
-export const metadata: Metadata = {
-  title: "Trabaja con nosotros — Desarrollador de software | Integra",
-  description:
+export const metadata = metadatos({
+  ruta: "/trabaja-con-nosotros",
+  titulo: "Trabaja con nosotros — Desarrollador de software | Integra",
+  descripcion:
     "Buscamos desarrollador de software con experiencia programando con IA, GitHub y manejo de servidores por terminal. Envía tu hoja de vida.",
-  alternates: { canonical: "/trabaja-con-nosotros" },
-  openGraph: {
-    title: "Buscamos desarrollador de software — Integra",
-    description: "Programación con IA, GitHub y servidores por terminal. Envía tu hoja de vida.",
-    url: "https://integracolombia.co/trabaja-con-nosotros",
-    siteName: "Integra Colombia",
-    locale: "es_CO",
-    type: "website",
-  },
-};
+});
 
 const requisitos = [
   {
