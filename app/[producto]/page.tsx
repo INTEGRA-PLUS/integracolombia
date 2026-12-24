@@ -11,7 +11,7 @@ import { RecorridoPago } from "../components/IntegraPay";
 import JsonLd from "../components/JsonLd";
 import Navbar from "../components/Navbar";
 import Reveal from "../components/Reveal";
-import { WaButton } from "../components/Ui";
+import { EnlacePagina, WaButton } from "../components/Ui";
 import WhatsAppFlotante from "../components/WhatsAppFlotante";
 import { productos } from "../lib/productos";
 import { SITIO, metadatos } from "../lib/seo";
@@ -103,9 +103,7 @@ export default async function PaginaProducto({ params }: Props) {
               <div className="mt-9 flex flex-wrap items-center gap-x-6 gap-y-3">
                 <WaButton mensaje={p.mensaje}>{p.boton}</WaButton>
                 {p.enlaceExterno && (
-                  <a href={p.enlaceExterno.href} className="text-sm font-semibold text-mint-300 underline-offset-4 hover:text-white hover:underline">
-                    {p.enlaceExterno.texto} <span aria-hidden>→</span>
-                  </a>
+                  <EnlacePagina href={p.enlaceExterno.href} externo>{p.enlaceExterno.texto}</EnlacePagina>
                 )}
               </div>
             </div>

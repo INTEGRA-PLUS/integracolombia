@@ -1,3 +1,4 @@
+import { INTEGRAPAY_URL } from "../lib/contacto";
 import Icon from "./Icon";
 import Reveal from "./Reveal";
 import { EnlacePagina, SectionHeader, WaButton } from "./Ui";
@@ -31,6 +32,7 @@ export default function IntegraPay() {
                 Activar Integra Pay
               </WaButton>
               <EnlacePagina href="/integra-pay">Cómo funciona Integra Pay</EnlacePagina>
+              <EnlacePagina href={INTEGRAPAY_URL} externo>Sitio oficial de IntegraPay</EnlacePagina>
             </Reveal>
           </div>
 

@@ -1,3 +1,4 @@
+import { INTEGRAPAY_URL } from "./contacto";
 import { modulos } from "./modulos";
 
 type Tarjeta = { icon: string; titulo: string; texto: string; puntos?: string[] };
@@ -122,7 +123,7 @@ export const productos: Producto[] = [
       "Tu cliente recibe el cobro en WhatsApp y paga desde el celular. Integra registra el pago, deja la factura al día y reconecta el servicio, sin que nadie revise capturas de pantalla.",
     mensaje: "Hola, quiero activar Integra Pay para cobrar en línea a mis clientes.",
     boton: "Activar Integra Pay",
-    enlaceExterno: { href: "https://integrapay.com.co/", texto: "Visitar el sitio de IntegraPay" },
+    enlaceExterno: { href: INTEGRAPAY_URL, texto: "Sitio oficial de IntegraPay" },
     secciones: [
       {
         titulo: "De la factura a la reconexión",
